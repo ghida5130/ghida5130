@@ -1,8 +1,8 @@
 ## 안녕하세요 박성수입니다
 
-<a href="https://comma-bice.vercel.app/"><img src="https://api.iconify.design/octicon/globe-24.svg?color=%237d8590" height="22" alt="포트폴리오" title="포트폴리오"></a>&nbsp;&nbsp;&nbsp;
-<a href="https://cstelladev.tistory.com/"><img src="https://cdn.simpleicons.org/tistory/7d8590" height="22" alt="블로그" title="블로그"></a>&nbsp;&nbsp;&nbsp;
-<a href="mailto:ghida5130@gmail.com"><img src="https://cdn.simpleicons.org/gmail/7d8590" height="22" alt="메일" title="메일"></a>
+<a href="https://comma-bice.vercel.app/"><img src="assets/links/portfolio.svg" height="28" alt="포트폴리오"></a>
+<a href="https://cstelladev.tistory.com/"><img src="assets/links/tistory.svg" height="28" alt="티스토리 블로그"></a>
+<a href="mailto:ghida5130@gmail.com"><img src="assets/links/mail.svg" height="28" alt="메일"></a>
 
 <br>
 
